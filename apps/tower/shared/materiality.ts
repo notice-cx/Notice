@@ -238,7 +238,7 @@ export const ASSET_PAYLOAD_INVENTORY = {
   osTimeZone: { class: "configuration", placement: "derived-only", destination: "FinancialsTab daily revenue window end" },
   botAnswer: { class: "material-current", placement: "primary-content", destination: "OverviewTab / BotAnswerLine" },
   botReading: { class: "material-current", placement: "primary-content", destination: "BotDetectorTab" },
-  botDays: { class: "supporting-evidence", placement: "progressive-disclosure", destination: "GrowthTab / People only" },
+  botDays: { class: "supporting-evidence", placement: "progressive-disclosure", destination: "GrowthTab / Without likely bots" },
   decisions: { class: "supporting-evidence", placement: "primary-content", destination: "Executive decisions and Bot Detector corrections" },
   handoffTasks: { class: "supporting-evidence", placement: "primary-content", destination: "Handoff badges" },
   operator: { class: "material-current", placement: "primary-content", destination: "OverviewTab / NeedsYou preview linking to task details and Tasks" },

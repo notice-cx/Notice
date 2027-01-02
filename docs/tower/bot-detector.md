@@ -125,7 +125,7 @@ You may know something that the reports do not show.
 - **These are real people** is on every likely bot, every unclear group and every busy time that Notice cannot tell.
 - **This is a bot** is on every unclear group and every busy time. On a likely bot it is in the opened row.
 
-The numbers on this page, on **Overview** and under **People only** follow your answer at once, and Notice remembers it for this product. **Undo** in the same row takes it back. When one press takes back more than one answer, the button [says how many](#when-the-visits-are-in-another-row-later). The row stays where it is until you open the page again. After that it is listed under what you said.
+The numbers on this page, on **Overview** and under **Without likely bots** follow your answer at once, and Notice remembers it for this product. **Undo** in the same row takes it back. When one press takes back more than one answer, the button [says how many](#when-the-visits-are-in-another-row-later). The row stays where it is until you open the page again. After that it is listed under what you said.
 
 An answer counts for the visits as you saw them. Notice can finish a new report while the page is open. When these visits are missing from it or look different there, Notice does not save the answer, says so, and shows the new report. Look at the visits again, and then answer. They look different when Notice now says something else about them, when clearly more or fewer of them stay, or when they have another browser version or open other pages. More visits alone are a reason only when there are many more: on the busiest day at least three times as many, and at least 50 more.
 
@@ -196,7 +196,7 @@ A saved answer has room for 2,000 characters. When a row needs more, the answer 
 
 ### Read your visits without bots
 
-On **Growth**, the **Sessions** chart has a switch. **People only** leaves the likely bots out. A line above the chart says that it is on, how many visits it leaves out, and how many visits without device details and how many unclear ones stay in. A dot above each bar still shows all visits. **All visits** turns it off. Days on which Google Analytics does not list every visit by device are left out, and the line names them. The switch is not there when no day has those details.
+On **Growth**, the **Sessions** chart has a switch. **Without likely bots** leaves the likely bots out. A line above the chart says that it is on, how many visits it leaves out, and how many visits without device details and how many unclear ones stay in. A dot above each bar still shows all visits. **All visits** turns it off. Days on which Google Analytics does not list every visit by device are left out, and the line names them. The switch is not there when no day has those details.
 
 These numbers come from Google Analytics' report about devices. That report counts more visits than the daily total, so the two do not have to match.
 
