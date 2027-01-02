@@ -175,7 +175,7 @@ figure may carry a small strip of its own recent days.
 | Fact | All products | One product | Other drawings, and the question each answers |
 |---|---|---|---|
 | Traffic | **Portfolio** | **Growth** | Home’s small line for each product, with no axis: which one is moving? It stays because the shape shows a change that the latest figure alone does not. **Overview** shows one figure. **Bot Detector** draws visits a day, split by who made them: what were these visits? |
-| Automated visits | None. | **Bot Detector** | **Overview**’s line, with each day’s share: how much of the traffic is bots? The **People only** switch on **Growth**’s sessions chart: what is left without them? |
+| Automated visits | None. | **Bot Detector** | **Overview**’s line, with each day’s share: how much of the traffic is bots? The **Without likely bots** switch on **Growth**’s sessions chart: what is left without them? |
 | Revenue | **Money** | **Money** tab | Home’s month so far, with its days: is this month normal? Portfolio shows yesterday’s revenue only. |
 | Open alerts | **Alerts** | **Alerts** tab | Home’s **Problems** and **Overview**’s **Open alerts**, three rows each: what should I open first? **Overview** draws a product count while an alert about it is under a week old: how far is it from normal? |
 | Page checks | **System health**, **Product health** | **Health** | None. |
@@ -278,8 +278,8 @@ redirect intact.
   that nobody is blocked and that past numbers stay. A rule that covers only a
   part of a bot says how large the part is, in percent. When bots were found and no fix is
   offered, its place says in two sentences why there is none or which days it
-  waits for, and leads to **Growth** with **People only** on. What speaks for
-  the verdict is in the bot's row. A bot that has not come for three finished
+  waits for, and leads to **Growth** with **Without likely bots** on. What speaks
+  for the verdict is in the bot's row. A bot that has not come for three finished
   days gets no fix there (`isAway`): the action is about the visits since.
   “Nothing to do” is for a page without likely bots and without many odd
   visits. **These are real people** is in the row of every likely bot, outlined
@@ -304,8 +304,8 @@ redirect intact.
   addresses out. The two reports of Google Analytics count visits differently,
   so the tab draws its own daily chart and says once that it does not have to
   match **Growth**.
-- **A changed view says so.** While **People only** is on, a line in the accent
-  colour above the chart says how many visits are left out and how many stay in
+- **A changed view says so.** While **Without likely bots** is on, a line in the
+  accent colour above the chart says how many visits are left out and how many stay in
   without being known. The chart keeps all visits as a mark beside each bar. The
   switch is kept in the address, so a link can open the chart with it on, and
   another tab turns it off.

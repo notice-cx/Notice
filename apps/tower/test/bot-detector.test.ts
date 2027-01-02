@@ -535,7 +535,7 @@ describe("rounding and words", () => {
   });
 });
 
-describe("People only", () => {
+describe("Without likely bots", () => {
   it("counts only days whose bots are known, and what stays in", () => {
     const left = withoutBots(report({ devicesFrom: "2026-06-30" }).days, 28)!;
     expect([left.from, left.to, left.length]).toEqual(["2026-06-30", END, 5]);

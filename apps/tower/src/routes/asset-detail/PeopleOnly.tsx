@@ -59,7 +59,7 @@ export function SessionsPanel({ botDays, ...panel }: ComponentProps<typeof Trend
       </div>
       <p className="m-0 mt-1 text-xs tabular-nums text-muted-foreground">{dayRange(from, to)}{days.length < left.length ? `, ${days.length} of these ${left.length} days` : ""}</p>
       <p role="status" className="m-0 mt-2.5 rounded-control bg-accent-soft px-3 py-2 text-xs leading-relaxed text-accent-text">
-        <strong className="font-semibold">{VISITS_CHOICE.people} is on.</strong>{" "}
+        <strong className="font-semibold">“{VISITS_CHOICE.people}” is on.</strong>{" "}
         {bots > 0 ? `${formatInt(bots)} likely bot ${bots === 1 ? "visit is" : "visits are"} left out of ${formatInt(visits)}.` : `No likely bots among ${countVisits(visits)}, so nothing is left out.`}
         {stay ? ` ${stay} stay in.` : ""}{about ? ` ${about}` : ""}
       </p>

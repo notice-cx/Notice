@@ -1163,7 +1163,7 @@ describe("notes above the chart", () => {
   });
 });
 
-describe("People only on the sessions chart", () => {
+describe("Without likely bots on the sessions chart", () => {
   const trend = { series: [], provisionalFrom: null, collectedAt: null, timeZoneChanges: [] };
   const panel = (from: BotReport | null, address = "/assets/med/growth") => render(
     <MemoryRouter initialEntries={[address]}>
@@ -1174,14 +1174,14 @@ describe("People only on the sessions chart", () => {
 
   it("is on when a link asks for it", () => {
     panel(site, peopleOnlyPath("/assets/med/growth"));
-    expect(screen.getByRole("status")).toHaveTextContent("People only is on.");
+    expect(screen.getByRole("status")).toHaveTextContent("“Without likely bots” is on.");
   });
 
   it("says so whenever it is on, keeps the original numbers beside it, and turns off again", () => {
     panel(site);
     expect(document.querySelector("[data-people-only]")).toBeNull();
-    press("People only");
-    expect(screen.getByRole("status")).toHaveTextContent(/People only is on\. [\d,]+ likely bot visits are left out of [\d,]+\./);
+    press("Without likely bots");
+    expect(screen.getByRole("status")).toHaveTextContent(/“Without likely bots” is on\. [\d,]+ likely bot visits are left out of [\d,]+\./);
     expect(document.body.textContent).toContain("All visits");
     press("All visits", screen.getByRole("group", { name: "Which visits" }));
     expect(screen.queryByRole("status")).toBeNull();
@@ -1200,7 +1200,7 @@ describe("People only on the sessions chart", () => {
 
   it("offers no switch where the report cannot tell bots from people", () => {
     panel(null);
-    expect(screen.queryByRole("button", { name: "People only" })).toBeNull();
+    expect(screen.queryByRole("button", { name: "Without likely bots" })).toBeNull();
   });
 });
 

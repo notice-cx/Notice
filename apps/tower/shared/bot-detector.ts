@@ -277,7 +277,7 @@ export function readBotAnswer(report: BotReport | null, decisions: readonly Asse
   return report && botAnswer(applyBotCorrections(report, botCorrections(decisions)));
 }
 
-/** Growth's reading: the days, so "People only" can redraw the visits. */
+/** Growth's reading: the days, so "Without likely bots" can redraw the visits. */
 export function readBotDays(report: BotReport | null, decisions: readonly AssetDecision[]): BotDay[] | null {
   return report && report.state === "ready"
     ? applyBotCorrections(report, botCorrections(decisions)).days

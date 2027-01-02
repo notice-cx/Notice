@@ -12,7 +12,7 @@ import { formatInt, formatSeriesDate } from "@/lib/format";
 export const VISITS_PARAM = "visits";
 
 /** The two names on that switch, wherever Notice says them. */
-export const VISITS_CHOICE = { all: "All visits", people: "People only" } as const;
+export const VISITS_CHOICE = { all: "All visits", people: "Without likely bots" } as const;
 
 export function peopleOnlyPath(growth: string): string {
   return `${growth}${growth.includes("?") ? "&" : "?"}${VISITS_PARAM}=people#sessions`;
